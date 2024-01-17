@@ -1,1 +1,3 @@
-Welcome to the be02-2nd-woof-animal_careservice wiki!
+* 프로젝트 정보
+* 소프트웨어 아키텍처
+* 시스템 아키텍처
